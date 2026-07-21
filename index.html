@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecuación Cuadrática</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+   <header>
+    <h1>Ecuaciones Cuadráticas</h1>
+    <p>Aprende cómo resolver ecuaciones cuadráticas</p>
+    <nav>
+        <ul>
+            <li><a href="#que-es">¿Qué es?</a></li>
+            <li><a href="#formula">Fórmula General</a></li>
+            <li><a href="#discriminante">El Discriminante</a></li>
+            <li><a href="#ejemplo">Ejemplos</a></li>
+            <li><a href="#calculadora">Calculadora</a></li>
+        </ul>
+    </nav>
+   </header>
+
+   <main class="contenedor">
+
+    <section id="que-es" class="tarjeta">
+        <h2>¿Qué es una ecuación cuadrática?</h2>
+        <p>Una ecuación cuadrática es una igualdad donde la incógnita de mayor exponente está elevada a la potencia de 2.</p>
+        <p><strong>Forma general:</strong></p>
+        <div class="formula-box">ax² + bx + c = 0</div>
+    </section>
+
+    <section id="formula" class="tarjeta">
+        <h2>Fórmula General</h2>
+        <p>La fórmula general sirve para encontrar soluciones, o raíces, de cualquier ecuación de segundo grado.</p>
+        <div class="formula-box">x = (-b ± √(b² - 4ac)) / (2a)</div>
+        <ul>
+            <li><strong>a:</strong> Coeficiente cuadrático (debe ser diferente de 0).</li>
+            <li><strong>b:</strong> Coeficiente lineal.</li>
+            <li><strong>c:</strong> Término independiente.</li>
+        </ul>
+    </section>
+
+    <section id="discriminante" class="tarjeta">
+        <h2>El Discriminante</h2>
+        <p>El discriminante determina la naturaleza de las raíces y se calcula con la expresión:</p>
+        <div class="formula-box">D = b² - 4ac</div>
+
+        <table class="tabla-info">
+            <thead>
+                <tr>
+                    <th>Valor del discriminante</th>
+                    <th>Resultado</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>D &gt; 0</td>
+                    <td>Dos soluciones reales diferentes</td>
+                </tr>
+                <tr>
+                    <td>D = 0</td>
+                    <td>Una solución real</td>
+                </tr>
+                <tr>
+                    <td>D &lt; 0</td>
+                    <td>Dos soluciones complejas</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="ejemplo" class="tarjeta">
+        <h2>Ejemplo</h2>
+        <p>Resolver la ecuación: <strong>x² - 5x + 6 = 0</strong></p>
+        <p>Identificamos los coeficientes: <strong>a = 1, b = -5, c = 6</strong></p>
+        <p>Aplicando la fórmula general:</p>
+        <p>x = (-(-5) ± √((-5)² - 4(1)(6))) / (2(1))</p>
+        <p>x = (5 ± √(25 - 24)) / 2</p>
+        <p>x = (5 ± 1) / 2</p>
+        <p><strong>Resultado:</strong> x₁ = 3, x₂ = 2</p>
+    </section>
+
+    <section id="calculadora" class="tarjeta calculadora-box">
+        <h2>Calculadora</h2>
+        <p>Ingrese los valores de <strong>a</strong>, <strong>b</strong> y <strong>c</strong> para resolver la ecuación <strong>ax² + bx + c = 0:</strong></p>
+
+        <form id="form-cuadratica">
+    <div class="grupo-input">
+        <label for="coef-a">Valor de a:</label>
+        <input type="text" inputmode="decimal" id="coef-a" placeholder="Ej. 1">
+    </div>
+
+    <div class="grupo-input">
+        <label for="coef-b">Valor de b:</label>
+        <input type="text" inputmode="decimal" id="coef-b" placeholder="Ej. -5">
+    </div>
+
+    <div class="grupo-input">
+        <label for="coef-c">Valor de c:</label>
+        <input type="text" inputmode="decimal" id="coef-c" placeholder="Ej. 6">
+    </div>
+
+    <button type="button" id="btn-calcular" onclick="resolverEcuacion()">Calcular raíces</button>
+</form>
+
+        <div id="mensaje-error" class="alerta oculto"></div>
+        <div id="resultado-salida" class="resultado-box oculto"></div>
+    </section>
+   </main>
+
+   <footer>
+    <p>&copy; 2026 Academia Virtual - Proyecto Ecuación Cuadrática</p>
+   </footer>
+
+   <script src="script.js"></script>
+</body>
+</html>
